@@ -20,4 +20,6 @@ I will continuously update this folder with my notes, dashboard projects, busine
 
 ## Current Status
 
-📅 Day 0 – Repository created. Power BI classes begin soon.
+## Progress
+
+This folder will grow as I learn, practice, and apply Power BI to real business problems.
